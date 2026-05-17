@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+
+
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.suo
+*.swp
+
+# Build / temporales
+dist/
+tmp/
